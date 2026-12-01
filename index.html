@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TuCartaVirtual — Cartas digitales con pedidos por WhatsApp</title>
+  <meta name="description" content="Creamos la carta virtual de tu restaurante: menú digital con código QR y pedidos directos a tu WhatsApp, sin comisiones.">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav__inner">
+      <a href="/" class="logo">Tu<span>Carta</span>Virtual</a>
+      <nav class="nav__links">
+        <a href="#como-funciona">Cómo funciona</a>
+        <a href="#planes">Planes</a>
+        <a href="demo/">Ver demo</a>
+        <a href="#contacto" class="btn btn--small">Quiero mi carta</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero__inner">
+        <div>
+          <p class="eyebrow">Para restaurantes, cafeterías y dark kitchens</p>
+          <h1>Tu carta en el móvil de tus clientes. Los pedidos, directo a tu WhatsApp.</h1>
+          <p class="lead">Diseñamos tu menú digital con tu marca, fotos y precios. Tus clientes eligen, arman su pedido y te lo envían por WhatsApp. Sin apps, sin comisiones por pedido.</p>
+          <div class="hero__cta">
+            <a href="demo/" class="btn">Probar la demo</a>
+            <a href="#planes" class="btn btn--ghost">Ver planes</a>
+          </div>
+        </div>
+        <div class="phone" aria-hidden="true">
+          <div class="phone__screen">
+            <div class="mock-item"><span>Lomo saltado</span><b>S/ 32</b></div>
+            <div class="mock-item"><span>Ceviche clásico</span><b>S/ 35</b></div>
+            <div class="mock-item"><span>Chicha morada</span><b>S/ 8</b></div>
+            <div class="mock-wa">Enviar pedido por WhatsApp</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="como-funciona" class="section">
+      <div class="container">
+        <h2>Cómo funciona</h2>
+        <div class="grid grid--3">
+          <article class="card">
+            <span class="step">1</span>
+            <h3>Nos envías tu menú</h3>
+            <p>Platos, precios, fotos y tu logo. Nosotros nos encargamos del diseño.</p>
+          </article>
+          <article class="card">
+            <span class="step">2</span>
+            <h3>Publicamos tu carta</h3>
+            <p>Con enlace propio y código QR listo para imprimir en mesas, flyers y redes.</p>
+          </article>
+          <article class="card">
+            <span class="step">3</span>
+            <h3>Recibes pedidos</h3>
+            <p>El cliente arma su pedido y te llega ordenado a WhatsApp, con total y datos de entrega.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="planes" class="section section--alt">
+      <div class="container">
+        <h2>Planes</h2>
+        <p class="section__lead">Precios referenciales — ajústalos a tu mercado.</p>
+        <div class="grid grid--3">
+          <article class="card plan">
+            <h3>Carta QR</h3>
+            <p class="price">S/ 49<small>/mes</small></p>
+            <ul>
+              <li>Menú digital con tu marca</li>
+              <li>Código QR para mesas</li>
+              <li>Hasta 40 productos</li>
+            </ul>
+          </article>
+          <article class="card plan plan--featured">
+            <h3>Pedidos WhatsApp</h3>
+            <p class="price">S/ 89<small>/mes</small></p>
+            <ul>
+              <li>Todo lo de Carta QR</li>
+              <li>Carrito y pedido a WhatsApp</li>
+              <li>Delivery o recojo en local</li>
+              <li>Productos ilimitados</li>
+            </ul>
+          </article>
+          <article class="card plan">
+            <h3>Web completa</h3>
+            <p class="price">S/ 149<small>/mes</small></p>
+            <ul>
+              <li>Todo lo de Pedidos WhatsApp</li>
+              <li>Dominio propio</li>
+              <li>Página del restaurante y galería</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="section">
+      <div class="container contact">
+        <h2>¿Listo para tener tu carta virtual?</h2>
+        <p class="section__lead">Escríbenos y te mostramos cómo se vería tu restaurante.</p>
+        <a class="btn btn--wa" id="contact-wa" href="#">Escribir por WhatsApp</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">© <span id="year"></span> TuCartaVirtual.com</div>
+  </footer>
+
+  <script>
+    // Cambia este número por el WhatsApp comercial (código de país + número, sin + ni espacios)
+    const SALES_WHATSAPP = "51999999999";
+    const msg = encodeURIComponent("Hola, quiero información sobre una carta virtual para mi restaurante.");
+    document.getElementById("contact-wa").href = `https://wa.me/${SALES_WHATSAPP}?text=${msg}`;
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

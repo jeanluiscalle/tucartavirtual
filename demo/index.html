@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carta — Restaurante Demo</title>
+  <link rel="stylesheet" href="../assets/css/menu.css">
+</head>
+<body>
+  <header class="r-header">
+    <h1 id="r-name">Cargando…</h1>
+    <p id="r-tagline"></p>
+  </header>
+
+  <nav class="cats" id="cats"></nav>
+  <main class="menu" id="menu"></main>
+
+  <button class="cart-bar" id="cart-bar" hidden>
+    <span id="cart-count">0 productos</span>
+    <strong id="cart-total">S/ 0.00</strong>
+    <span>Ver pedido →</span>
+  </button>
+
+  <dialog class="checkout" id="checkout">
+    <form method="dialog" id="checkout-form">
+      <h2>Tu pedido</h2>
+      <ul class="cart-list" id="cart-list"></ul>
+      <p class="cart-total">Total: <strong id="checkout-total"></strong></p>
+
+      <label>Nombre<input name="name" required autocomplete="name"></label>
+      <fieldset>
+        <legend>Entrega</legend>
+        <label class="inline"><input type="radio" name="mode" value="Delivery" checked> Delivery</label>
+        <label class="inline"><input type="radio" name="mode" value="Recojo en local"> Recojo en local</label>
+      </fieldset>
+      <label id="address-field">Dirección<input name="address" autocomplete="street-address"></label>
+      <label>Notas (opcional)<textarea name="notes" rows="2" placeholder="Sin cebolla, cambio para S/ 100…"></textarea></label>
+
+      <div class="checkout__actions">
+        <button type="button" class="btn-link" id="close-checkout">Seguir pidiendo</button>
+        <button type="submit" class="btn-wa">Enviar pedido por WhatsApp</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="../assets/js/menu.js" data-menu="menu.json"></script>
+</body>
+</html>

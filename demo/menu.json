@@ -1,0 +1,32 @@
+{
+  "restaurant": {
+    "name": "La Sazón de la Casa",
+    "tagline": "Comida criolla · Delivery y recojo",
+    "whatsapp": "51999999999",
+    "currency": "S/"
+  },
+  "categories": [
+    {
+      "name": "Entradas",
+      "items": [
+        { "id": "papa-huancaina", "name": "Papa a la huancaína", "description": "Papas sancochadas con crema de ají amarillo.", "price": 14 },
+        { "id": "causa-limena", "name": "Causa limeña", "description": "Causa de pollo con palta y mayonesa.", "price": 16 }
+      ]
+    },
+    {
+      "name": "Fondos",
+      "items": [
+        { "id": "lomo-saltado", "name": "Lomo saltado", "description": "Lomo fino al wok con papas fritas y arroz.", "price": 32 },
+        { "id": "aji-gallina", "name": "Ají de gallina", "description": "Pechuga deshilachada en crema de ají amarillo.", "price": 26 },
+        { "id": "ceviche", "name": "Ceviche clásico", "description": "Pescado del día, limón, cebolla y camote.", "price": 35 }
+      ]
+    },
+    {
+      "name": "Bebidas",
+      "items": [
+        { "id": "chicha", "name": "Chicha morada (vaso)", "description": "Preparada en casa.", "price": 8 },
+        { "id": "limonada", "name": "Limonada frozen", "description": "Limón, hielo y hierbabuena.", "price": 10 }
+      ]
+    }
+  ]
+}
