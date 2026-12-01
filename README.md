@@ -68,5 +68,5 @@ npx serve .
 
 Los botones "Quiero mi carta digital" y "Elegir N páginas" (atributo `data-lead`) abren un formulario en `index.html` (`#lead`). Pide nombre, celular, negocio, tipo de comida, distrito, si ya hace delivery y el plan, y al enviarlo abre WhatsApp (`SALES_WHATSAPP`) con esos datos ya escritos. Sin JavaScript, el botón abre WhatsApp directamente.
 
-Medición: si instalas el Pixel de Meta en `index.html`, cada envío registra el evento `Lead` automáticamente.
+Medición: el Pixel de Meta `1010154285488358` (conjunto de datos YAPEDISTE) está en `index.html`. Registra `PageView` en cada visita, `Lead` al enviar el formulario y `Contact` al abrir WhatsApp directo (botón flotante y consultas).
 

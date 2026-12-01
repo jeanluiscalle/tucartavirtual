@@ -11,6 +11,12 @@ document.querySelectorAll("[data-wa]").forEach((link) => {
   link.href = waLink(link.dataset.wa);
   link.target = "_blank";
   link.rel = "noopener";
+  // Consultas directas por WhatsApp (sin formulario): evento Contact del Pixel de Meta.
+  if (!("lead" in link.dataset)) {
+    link.addEventListener("click", () => {
+      if (typeof window.fbq === "function") window.fbq("track", "Contact");
+    });
+  }
 });
 
 document.querySelectorAll("[data-year]").forEach((el) => {
