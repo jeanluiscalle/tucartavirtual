@@ -82,7 +82,7 @@
         <a href="#demo">Demo</a>
         <a href="#planes">Planes</a>
         <a href="#preguntas">Preguntas</a>
-        <a class="btn btn--small" href="#" data-wa="Hola, quiero mi carta digital de YaPediste?">Quiero mi carta digital</a>
+        <a class="btn btn--small" href="#" data-wa="Hola, quiero mi carta digital de YaPediste?" data-lead>Quiero mi carta digital</a>
       </nav>
     </div>
   </header>
@@ -103,7 +103,7 @@
           </div>
 
           <div class="hero__actions">
-            <a class="btn btn--lg" href="#" data-wa="Hola, quiero mi carta digital de YaPediste?">Quiero mi carta digital</a>
+            <a class="btn btn--lg" href="#" data-wa="Hola, quiero mi carta digital de YaPediste?" data-lead>Quiero mi carta digital</a>
             <a class="btn btn--lg btn--ghost" href="demo/">Probar demo</a>
           </div>
         </div>
@@ -293,7 +293,7 @@
               <li><svg aria-hidden="true"><use href="#i-check"/></svg>Carrito y pedido a WhatsApp</li>
               <li><svg aria-hidden="true"><use href="#i-check"/></svg>Delivery o recojo en local</li>
             </ul>
-            <a class="btn btn--outline" href="#" data-wa="Hola, quiero el plan de 1 página (S/299 al año) de YaPediste?">Elegir 1 página</a>
+            <a class="btn btn--outline" href="#" data-wa="Hola, quiero el plan de 1 página (S/299 al año) de YaPediste?" data-lead="1">Elegir 1 página</a>
           </article>
           <article class="plan plan--hot">
             <span class="plan__tag">15% de descuento</span>
@@ -305,7 +305,7 @@
               <li><svg aria-hidden="true"><use href="#i-check"/></svg>Ideal para 2 locales o 2 marcas</li>
               <li><svg aria-hidden="true"><use href="#i-check"/></svg>Ahorras S/90</li>
             </ul>
-            <a class="btn" href="#" data-wa="Hola, quiero el plan de 2 páginas (S/508 al año) de YaPediste?">Elegir 2 páginas</a>
+            <a class="btn" href="#" data-wa="Hola, quiero el plan de 2 páginas (S/508 al año) de YaPediste?" data-lead="2">Elegir 2 páginas</a>
           </article>
           <article class="plan">
             <span class="plan__tag">25% de descuento</span>
@@ -317,7 +317,7 @@
               <li><svg aria-hidden="true"><use href="#i-check"/></svg>Ideal para cadenas o dark kitchens</li>
               <li><svg aria-hidden="true"><use href="#i-check"/></svg>Ahorras S/225</li>
             </ul>
-            <a class="btn btn--outline" href="#" data-wa="Hola, quiero el plan de 3 páginas (S/672 al año) de YaPediste?">Elegir 3 páginas</a>
+            <a class="btn btn--outline" href="#" data-wa="Hola, quiero el plan de 3 páginas (S/672 al año) de YaPediste?" data-lead="3">Elegir 3 páginas</a>
           </article>
         </div>
       </div>
@@ -398,7 +398,7 @@
         <h2>Y tu restaurante, ¿ya pediste tu carta digital?</h2>
         <p>¡Pide lo que te provoca! Tus clientes ya están en el celular: que te encuentren a un solo toque.</p>
         <div class="final__actions">
-          <a class="btn btn--lg btn--mango" href="#" data-wa="Hola, quiero mi carta digital de YaPediste?">Quiero mi carta digital</a>
+          <a class="btn btn--lg btn--mango" href="#" data-wa="Hola, quiero mi carta digital de YaPediste?" data-lead>Quiero mi carta digital</a>
           <a class="btn btn--lg btn--ghost-light" href="demo/">Probar demo</a>
         </div>
       </div>
@@ -432,6 +432,61 @@
   <a class="wa-float" href="#" data-wa="Hola, quiero mi carta digital de YaPediste?" aria-label="Escríbenos por WhatsApp">
     <svg aria-hidden="true"><use href="#i-wa"/></svg>
   </a>
+
+  <dialog class="lead" id="lead" aria-labelledby="lead-title">
+    <form class="lead__form" id="lead-form" novalidate>
+      <button class="lead__close" type="button" data-lead-close aria-label="Cerrar formulario"><svg aria-hidden="true"><use href="#i-x"/></svg></button>
+      <h2 id="lead-title">Quiero mi carta digital</h2>
+      <p class="lead__intro">Completa tus datos (30 segundos) y continúa por WhatsApp con un asesor.</p>
+      <div class="lead__grid">
+        <label class="field">Tu nombre
+          <input name="nombre" type="text" autocomplete="name" required maxlength="60" placeholder="Ej. Rosa Quispe">
+        </label>
+        <label class="field">Celular / WhatsApp
+          <input name="celular" type="tel" inputmode="tel" autocomplete="tel" required pattern="[0-9 +]{9,15}" maxlength="15" placeholder="Ej. 987 654 321">
+        </label>
+        <label class="field field--full">Nombre de tu negocio
+          <input name="negocio" type="text" autocomplete="organization" required maxlength="80" placeholder="Ej. Pollería El Buen Sabor">
+        </label>
+        <label class="field">Tipo de comida
+          <select name="tipo" required>
+            <option value="">Elige una opción</option>
+            <option>Restaurante / menú</option>
+            <option>Pollería</option>
+            <option>Cevichería / marina</option>
+            <option>Chifa</option>
+            <option>Comida rápida / sanguchería</option>
+            <option>Pizzería</option>
+            <option>Cafetería / postres</option>
+            <option>Juguería</option>
+            <option>Dark kitchen</option>
+            <option>Otro</option>
+          </select>
+        </label>
+        <label class="field">Distrito y ciudad
+          <input name="ubicacion" type="text" autocomplete="address-level2" required maxlength="80" placeholder="Ej. Miraflores, Lima">
+        </label>
+        <fieldset class="field field--full">
+          <legend>¿Ya haces delivery?</legend>
+          <div class="chips">
+            <label><input type="radio" name="delivery" value="Sí, ya hago delivery" required> Sí</label>
+            <label><input type="radio" name="delivery" value="Todavía no, quiero empezar"> Todavía no</label>
+          </div>
+        </fieldset>
+        <label class="field field--full">Plan de interés
+          <select name="plan">
+            <option value="Aún no sé, quiero asesoría">Aún no sé, quiero asesoría</option>
+            <option value="1 página (S/299 al año)">1 página · S/299 al año</option>
+            <option value="2 páginas (S/508 al año)">2 páginas · S/508 al año</option>
+            <option value="3 páginas (S/672 al año)">3 páginas · S/672 al año</option>
+          </select>
+        </label>
+      </div>
+      <p class="lead__error" id="lead-error" role="alert" hidden>Completa los campos marcados para continuar.</p>
+      <button class="btn btn--lg lead__submit" type="submit"><svg aria-hidden="true"><use href="#i-wa"/></svg>Enviar por WhatsApp</button>
+      <p class="lead__note">Sin compromiso. Te respondemos por WhatsApp.</p>
+    </form>
+  </dialog>
 
   <script src="assets/js/main.js" defer></script>
 </body>
