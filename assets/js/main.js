@@ -1,7 +1,7 @@
 // YaPediste? — interacciones de la página principal.
 
 // WhatsApp comercial: código de país + número, sin "+" ni espacios.
-const SALES_WHATSAPP = "51930372417";
+const SALES_WHATSAPP = "51992309823";
 
 const waLink = (message) =>
   `https://wa.me/${SALES_WHATSAPP}?text=${encodeURIComponent(message)}`;
