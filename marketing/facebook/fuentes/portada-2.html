@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><link rel="stylesheet" href="base.css">
+<style>
+  /* 1640 x 624. Contenido centrado dentro de x 265–1375. */
+  body { width: 1640px; height: 624px; position: relative; background: var(--cream); color: var(--ink); }
+  .band { position: absolute; left: 0; right: 0; bottom: 0; height: 150px; background: var(--fire); }
+  .center { position: absolute; left: 50%; top: 58px; transform: translateX(-50%); width: 1100px; text-align: center; }
+  .brand { display: inline-flex; align-items: center; gap: 12px; font-family: "Poppins"; font-weight: 900; font-size: 34px; letter-spacing: -1.2px; line-height: 1; }
+  .brand svg { width: 44px; height: 41px; }
+  .brand b { color: var(--fire); font-weight: 900; }
+  h1 { margin-top: 20px; font-family: "Poppins"; font-weight: 900; font-size: 92px; letter-spacing: -3.5px; line-height: 1; }
+  h1 em { font-style: normal; color: var(--fire); }
+  .sub { margin-top: 14px; font-family: "Poppins"; font-weight: 600; font-size: 28px; color: var(--gray); }
+  .plates { position: absolute; left: 50%; bottom: 46px; transform: translateX(-50%); display: flex; gap: 34px; align-items: flex-end; }
+  .plate { width: 200px; height: 200px; border-radius: 50%; overflow: hidden; border: 9px solid var(--white); box-shadow: 0 22px 40px -18px rgba(0,0,0,.45); }
+  .plate img { width: 100%; height: 100%; object-fit: cover; }
+  .plate--big { width: 236px; height: 236px; }
+  .tag { position: absolute; right: 300px; bottom: 74px; font-family: "Poppins"; font-weight: 800; font-size: 26px; background: var(--mango); padding: 12px 24px; border-radius: 999px; transform: rotate(-4deg); box-shadow: 0 16px 30px -14px rgba(0,0,0,.4); }
+  .url { position: absolute; right: 330px; bottom: 22px; font-family: "Poppins"; font-weight: 700; font-size: 26px; color: var(--white); }
+</style></head>
+<body>
+  <div class="band"></div>
+  <div class="center">
+    <div class="brand">
+      <svg viewBox="0 0 52 48"><path d="M16 4h20a12 12 0 0 1 12 12v8a12 12 0 0 1-12 12H22l-10 8 1.6-8.6A12 12 0 0 1 4 24v-8A12 12 0 0 1 16 4Z" fill="#F04418"/><path d="m15.5 20.5 6 6 11-11.5" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="44" cy="6" r="6" fill="#FFCA28" stroke="#fff" stroke-width="3"/></svg>
+      <span><b>Ya</b>Pediste?</span>
+    </div>
+    <h1>Escanea. Elige. <em>Pide.</em></h1>
+    <p class="sub">¡Pide lo que te provoca! Directo al WhatsApp de tu restaurante.</p>
+  </div>
+  <div class="plates">
+    <div class="plate"><img src="../../../assets/img/ceviche.jpg" alt=""></div>
+    <div class="plate plate--big"><img src="../../../assets/img/lomo-saltado.jpg" alt=""></div>
+    <div class="plate"><img src="../../../assets/img/chicha.jpg" alt=""></div>
+  </div>
+  <div class="url">yapediste.com</div>
+  <div class="tag">¡Por menos de S/1 al día!</div>
+</body></html>

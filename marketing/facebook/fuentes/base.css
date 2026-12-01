@@ -1,0 +1,7 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@500;600&family=Poppins:wght@600;700;800;900&display=block");
+:root { --fire: #F04418; --mango: #FFCA28; --ink: #191919; --cream: #FFF6EB; --white: #fff; --gray: #555; --wa: #25D366; }
+* { box-sizing: border-box; margin: 0; }
+html, body { overflow: hidden; }
+body { font-family: "Inter", sans-serif; -webkit-font-smoothing: antialiased; }
+.display { font-family: "Poppins", sans-serif; }
+.mark { display: block; }
