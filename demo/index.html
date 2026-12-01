@@ -1,29 +1,47 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-PE">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Carta — Restaurante Demo</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Carta digital de ejemplo — YaPediste?</title>
+  <meta name="description" content="Carta digital de ejemplo hecha con YaPediste?: elige tus platos y envía tu pedido por WhatsApp.">
+  <meta name="theme-color" content="#F04418">
+  <link rel="icon" href="../assets/brand/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../assets/brand/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../assets/brand/apple-touch-icon.png">
+  <meta property="og:title" content="Carta digital de ejemplo — YaPediste?">
+  <meta property="og:description" content="Escanea. Elige. Pide. Así se ve una carta digital con pedidos por WhatsApp.">
+  <meta property="og:image" content="https://jeanluiscalle.github.io/tucartavirtual/assets/brand/og-image.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700;800;900&display=swap">
   <link rel="stylesheet" href="../assets/css/menu.css">
 </head>
 <body>
   <header class="r-header">
-    <h1 id="r-name">Cargando…</h1>
+    <h1 id="r-name">Cargando la carta…</h1>
     <p id="r-tagline"></p>
   </header>
 
-  <nav class="cats" id="cats"></nav>
+  <nav class="cats" id="cats" aria-label="Categorías"></nav>
   <main class="menu" id="menu"></main>
 
-  <button class="cart-bar" id="cart-bar" hidden>
+  <p class="powered">
+    <a href="../" target="_top">
+      <img src="../assets/brand/favicon.svg" alt="" width="22" height="22">
+      Carta hecha con <b><span>Ya</span>Pediste?</b>
+    </a>
+  </p>
+
+  <button class="cart-bar" id="cart-bar" type="button" hidden>
     <span id="cart-count">0 productos</span>
     <strong id="cart-total">S/ 0.00</strong>
-    <span>Ver pedido →</span>
+    <span>Ver pedido</span>
   </button>
 
-  <dialog class="checkout" id="checkout">
+  <dialog class="checkout" id="checkout" aria-labelledby="checkout-title">
     <form method="dialog" id="checkout-form">
-      <h2>Tu pedido</h2>
+      <h2 id="checkout-title">Tu pedido</h2>
       <ul class="cart-list" id="cart-list"></ul>
       <p class="cart-total">Total: <strong id="checkout-total"></strong></p>
 

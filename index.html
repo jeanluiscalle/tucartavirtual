@@ -1,142 +1,438 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-PE">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>YaPediste — Cartas digitales con pedidos por WhatsApp</title>
-  <meta property="og:title" content="YaPediste — Tu carta digital con pedidos a WhatsApp">
-  <meta name="description" content="Creamos la carta virtual de tu restaurante: menú digital con código QR y pedidos directos a tu WhatsApp, sin comisiones.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>YaPediste? — Tu carta digital con pedidos por WhatsApp</title>
+  <meta name="description" content="Digitaliza la carta de tu restaurante, comparte tu código QR y recibe pedidos directo por WhatsApp. Sin aplicaciones y sin comisiones por pedido. Por menos de S/1 al día.">
+  <meta name="theme-color" content="#F04418">
+  <link rel="canonical" href="https://yapediste.com/">
+
+  <link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/brand/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_PE">
+  <meta property="og:site_name" content="YaPediste?">
+  <meta property="og:title" content="YaPediste? — Tu restaurante online. Tus pedidos por WhatsApp.">
+  <meta property="og:description" content="Carta digital con código QR y pedidos directo a tu WhatsApp. Sin comisiones por pedido. Por menos de S/1 al día.">
+  <meta property="og:url" content="https://yapediste.com/">
+  <meta property="og:image" content="https://jeanluiscalle.github.io/tucartavirtual/assets/brand/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700;800;900&display=swap">
   <link rel="stylesheet" href="assets/css/styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "YaPediste?",
+    "url": "https://yapediste.com/",
+    "logo": "https://jeanluiscalle.github.io/tucartavirtual/assets/brand/icono-512.png",
+    "slogan": "Escanea. Elige. Pide.",
+    "areaServed": "PE"
+  }
+  </script>
 </head>
 <body>
-  <header class="nav">
-    <div class="container nav__inner">
-      <a href="./" class="logo">Ya<span>Pediste</span></a>
-      <nav class="nav__links">
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+
+  <!-- Íconos reutilizables -->
+  <svg width="0" height="0" class="sprite" aria-hidden="true">
+    <symbol id="i-logo" viewBox="0 0 52 48"><path d="M16 4h20a12 12 0 0 1 12 12v8a12 12 0 0 1-12 12H22l-10 8 1.6-8.6A12 12 0 0 1 4 24v-8A12 12 0 0 1 16 4Z" fill="#F04418"/><path d="m15.5 20.5 6 6 11-11.5" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="44" cy="6" r="6" fill="#FFCA28" stroke="#fff" stroke-width="3"/></symbol>
+    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.200 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></symbol>
+    <symbol id="i-qr" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M14 14h3v3M21 14v.01M14 21h7v-4M17.5 17.5v.01"/></g></symbol>
+    <symbol id="i-cart" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h2l2.4 11.2a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.5-1.1L21 8H6.2"/><circle cx="9.5" cy="20" r="1.3"/><circle cx="17" cy="20" r="1.3"/></g></symbol>
+    <symbol id="i-percent" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M19 5 5 19"/><circle cx="7" cy="7" r="2.5"/><circle cx="17" cy="17" r="2.5"/></g></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></g></symbol>
+    <symbol id="i-bike" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="5.5" cy="17" r="3"/><circle cx="18.5" cy="17" r="3"/><path d="M8.5 17h5l3-6h-4M14 6h2.5l2 11M5.5 17 9 10h4"/></g></symbol>
+    <symbol id="i-brush" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 4.5 19.5 9.5 11 18H6v-5Z"/><path d="M12.5 6.5l5 5"/></g></symbol>
+    <symbol id="i-share" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></g></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
+    <symbol id="i-plate" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="17" r="9"/><circle cx="16" cy="17" r="5"/><path d="M4 6v7a2 2 0 0 0 2 2v12M4 6v5M7 6v5M28 6c-2 1.5-3 4-3 7v2h3v12"/></g></symbol>
+    <symbol id="i-chicken" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 13a7 7 0 1 0-8 7l-2.5 2.5"/><path d="M8.5 22.5a2 2 0 1 0-3 2.5 2 2 0 1 0 2.5-3"/><path d="M13 9a3.5 3.5 0 0 1 4 1"/><path d="M19.5 20.5h8M21 24.5h6M22.5 28.5h3"/></g></symbol>
+    <symbol id="i-fish" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16c4-6 10-8 15-6 2.5 1 4.5 3 6 6-1.5 3-3.5 5-6 6-5 2-11 0-15-6Z"/><path d="M25 16l4-4v8Z"/><circle cx="10" cy="14.5" r="1" fill="currentColor"/><path d="M15 12c1.2 2.5 1.2 5.5 0 8"/></g></symbol>
+    <symbol id="i-coffee" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13h17v7a7 7 0 0 1-7 7h-3a7 7 0 0 1-7-7Z"/><path d="M22 15h2a3.5 3.5 0 0 1 0 7h-2.5"/><path d="M10 4c-1 1.5 1 2.5 0 4M15 4c-1 1.5 1 2.5 0 4"/></g></symbol>
+    <symbol id="i-burger" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 14a11 8 0 0 1 22 0Z"/><path d="M4 18.5c2 1.5 4 1.5 6 0s4-1.5 6 0 4 1.5 6 0 4-1.5 6 0"/><path d="M6 23h20a4 4 0 0 1-4 4H10a4 4 0 0 1-4-4Z"/><path d="M12 10v.01M17 9v.01M21 11v.01"/></g></symbol>
+    <symbol id="i-wok" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 15h22a11 9 0 0 1-22 0Z"/><path d="M25 15h4"/><path d="M10 11 14 4M16 11 21 4"/></g></symbol>
+    <symbol id="i-juice" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 10h16l-2 18H10Z"/><path d="M17 10l3-7h4"/><path d="M9 16h14"/></g></symbol>
+    <symbol id="i-kitchen" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 1 1 3-8.5A5 5 0 0 1 22 8a4 4 0 0 1 0 5Z"/><path d="M10 13v8h12v-8"/><path d="M6 26h20"/></g></symbol>
+  </svg>
+
+  <header class="site-header" id="top">
+    <div class="wrap header-bar">
+      <a href="./" class="brand" aria-label="YaPediste? inicio">
+        <svg class="brand-mark" aria-hidden="true"><use href="#i-logo"/></svg>
+        <span class="brand-word"><b>Ya</b>Pediste?</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="menu-toggle__bars" aria-hidden="true"></span>
+        <span class="sr-only">Abrir menú</span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Principal">
+        <a href="#beneficios">Beneficios</a>
         <a href="#como-funciona">Cómo funciona</a>
+        <a href="#demo">Demo</a>
         <a href="#planes">Planes</a>
-        <a href="demo/">Ver demo</a>
-        <a href="#contacto" class="btn btn--small">Quiero mi carta</a>
+        <a href="#preguntas">Preguntas</a>
+        <a class="btn btn--small" href="#" data-wa="Hola, quiero mi carta digital de YaPediste?">Quiero mi carta digital</a>
       </nav>
     </div>
   </header>
 
-  <main>
+  <main id="contenido">
+
+    <!-- Sección principal -->
     <section class="hero">
-      <div class="container hero__inner">
-        <div>
-          <p class="eyebrow">Para restaurantes, cafeterías y dark kitchens</p>
-          <h1>Tu carta en el móvil de tus clientes. Los pedidos, directo a tu WhatsApp.</h1>
-          <p class="lead">Diseñamos tu menú digital con tu marca, fotos y precios. Tus clientes eligen, arman su pedido y te lo envían por WhatsApp. Sin apps, sin comisiones por pedido.</p>
-          <p class="daily">Diseño profesional <strong>por menos de S/ 1 por día</strong> <small>(S/ 299 al año)</small></p>
-          <div class="hero__cta">
-            <a href="demo/" class="btn">Probar la demo</a>
-            <a href="#planes" class="btn btn--ghost">Ver planes</a>
+      <div class="wrap hero__grid">
+        <div class="hero__copy">
+          <p class="hero__eyebrow">LA CARTA DIGITAL DE LOS RESTAURANTES</p>
+          <h1 class="hero__title">Tu restaurante online. <span>Tus pedidos por WhatsApp.</span></h1>
+          <p class="hero__lead">Digitaliza tu carta, comparte tu código QR y recibe pedidos directamente por WhatsApp. Sin aplicaciones y sin comisiones por pedido.</p>
+
+          <div class="offer">
+            <p class="offer__hook">¡Por menos de S/1 al día!</p>
+            <p class="offer__terms">S/299 al año.</p>
+          </div>
+
+          <div class="hero__actions">
+            <a class="btn btn--lg" href="#" data-wa="Hola, quiero mi carta digital de YaPediste?">Quiero mi carta digital</a>
+            <a class="btn btn--lg btn--ghost" href="demo/">Probar demo</a>
           </div>
         </div>
-        <img class="hero__img" src="assets/img/hero.jpg" width="1920" height="1086"
-             alt="Mesa con lomo saltado, ceviche, causa limeña y chicha morada junto a un celular mostrando la carta digital">
-      </div>
-    </section>
 
-    <section class="section showcase">
-      <div class="container">
-        <h2>Fotos que abren el apetito</h2>
-        <p class="section__lead">Tus platos se presentan con imágenes profesionales. Así se ve una carta hecha por nosotros:</p>
-        <div class="showcase__grid">
-          <figure><img src="assets/img/lomo-saltado.jpg" alt="Lomo saltado" loading="lazy" width="600" height="600"><figcaption>Lomo saltado <b>S/ 32</b></figcaption></figure>
-          <figure><img src="assets/img/ceviche.jpg" alt="Ceviche clásico" loading="lazy" width="600" height="600"><figcaption>Ceviche clásico <b>S/ 35</b></figcaption></figure>
-          <figure><img src="assets/img/causa-limena.jpg" alt="Causa limeña" loading="lazy" width="600" height="600"><figcaption>Causa limeña <b>S/ 16</b></figcaption></figure>
-          <figure><img src="assets/img/chicha.jpg" alt="Chicha morada" loading="lazy" width="600" height="600"><figcaption>Chicha morada <b>S/ 8</b></figcaption></figure>
+        <div class="hero__stage" role="img" aria-label="Así funciona: el cliente escanea el QR, elige sus platos y el pedido llega a tu WhatsApp con el total">
+          <figure class="stage-photo stage-photo--a"><img src="assets/img/ceviche.jpg" alt="" width="600" height="600"></figure>
+          <figure class="stage-photo stage-photo--b"><img src="assets/img/causa-limena.jpg" alt="" width="600" height="600"></figure>
+
+          <div class="qr-tag">
+            <svg><use href="#i-qr"/></svg>
+            <span>Escanea</span>
+          </div>
+
+          <div class="phone">
+            <div class="phone__notch"></div>
+            <div class="phone__screen">
+              <div class="pm-head">
+                <strong>La Sazón de la Casa</strong>
+                <span>Comida criolla · Delivery y recojo</span>
+              </div>
+              <div class="pm-tabs"><span class="is-on">Fondos</span><span>Entradas</span><span>Bebidas</span></div>
+              <div class="pm-item pm-item--pick">
+                <img src="assets/img/thumb/lomo-saltado.jpg" alt="" width="200" height="200">
+                <div><b>Lomo saltado</b><small>S/ 32.00</small></div>
+                <span class="pm-add"><span class="pm-add__plus">+</span><span class="pm-add__qty">1</span></span>
+              </div>
+              <div class="pm-item">
+                <img src="assets/img/thumb/aji-gallina.jpg" alt="" width="200" height="200">
+                <div><b>Ají de gallina</b><small>S/ 26.00</small></div>
+                <span class="pm-add"><span class="pm-add__plus">+</span></span>
+              </div>
+              <div class="pm-item">
+                <img src="assets/img/thumb/chicha.jpg" alt="" width="200" height="200">
+                <div><b>Chicha morada</b><small>S/ 8.00</small></div>
+                <span class="pm-add"><span class="pm-add__plus">+</span></span>
+              </div>
+              <div class="pm-cart">
+                <svg><use href="#i-cart"/></svg>
+                <span>1 producto</span>
+                <b>S/ 32.00</b>
+              </div>
+            </div>
+          </div>
+
+          <div class="ticket">
+            <div class="ticket__head"><svg><use href="#i-wa"/></svg> Nuevo pedido</div>
+            <p>1 × Lomo saltado</p>
+            <p class="ticket__total">Total: S/ 32.00</p>
+            <p class="ticket__meta">Delivery · Av. Grau 450</p>
+          </div>
+
+          <ol class="slogan">
+            <li>Escanea.</li><li>Elige.</li><li>Pide.</li>
+          </ol>
         </div>
-        <p class="showcase__cta"><a href="demo/" class="btn">Ver la carta completa y hacer un pedido de prueba</a></p>
       </div>
     </section>
 
-    <section id="como-funciona" class="section">
-      <div class="container">
-        <h2>Cómo funciona</h2>
-        <div class="grid grid--3">
-          <article class="card">
-            <span class="step">1</span>
-            <h3>Nos envías tu menú</h3>
-            <p>Platos, precios, fotos y tu logo. Nosotros nos encargamos del diseño.</p>
-          </article>
-          <article class="card">
-            <span class="step">2</span>
-            <h3>Publicamos tu carta</h3>
-            <p>Con enlace propio y código QR listo para imprimir en mesas, flyers y redes.</p>
-          </article>
-          <article class="card">
-            <span class="step">3</span>
-            <h3>Recibes pedidos</h3>
-            <p>El cliente arma su pedido y te llega ordenado a WhatsApp, con total y datos de entrega.</p>
-          </article>
+    <!-- Beneficios -->
+    <section class="block" id="beneficios">
+      <div class="wrap">
+        <div class="block__head">
+          <h2>Más pedidos, cero comisiones.</h2>
+          <p>Tu carta, siempre a la mano. Tus clientes ven tus platos con foto y te escriben con el pedido listo.</p>
+        </div>
+        <ul class="benefits">
+          <li>
+            <span class="benefits__icon"><svg><use href="#i-percent"/></svg></span>
+            <h3>Cero comisiones por pedido</h3>
+            <p>Pagas S/299 al año. Lo que vendes por tu carta no tiene comisión.</p>
+          </li>
+          <li>
+            <span class="benefits__icon"><svg><use href="#i-phone"/></svg></span>
+            <h3>Sin aplicaciones</h3>
+            <p>Tus clientes abren la carta desde el QR o un enlace. No descargan nada.</p>
+          </li>
+          <li>
+            <span class="benefits__icon benefits__icon--wa"><svg><use href="#i-wa"/></svg></span>
+            <h3>Pedidos claros en WhatsApp</h3>
+            <p>Te llega cada producto con cantidades, total, nombre del cliente y datos de entrega.</p>
+          </li>
+          <li>
+            <span class="benefits__icon"><svg><use href="#i-bike"/></svg></span>
+            <h3>Delivery o recojo</h3>
+            <p>El cliente elige cómo recibe su pedido y, si es delivery, deja su dirección.</p>
+          </li>
+          <li>
+            <span class="benefits__icon"><svg><use href="#i-brush"/></svg></span>
+            <h3>Con tu marca y tus fotos</h3>
+            <p>Tu nombre, tus platos y tus precios, ordenados por categorías.</p>
+          </li>
+          <li>
+            <span class="benefits__icon"><svg><use href="#i-share"/></svg></span>
+            <h3>Compártela donde quieras</h3>
+            <p>Pon el QR en tus mesas y el enlace en tus redes y estados de WhatsApp.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Cómo funciona -->
+    <section class="block block--cream" id="como-funciona">
+      <div class="wrap">
+        <div class="block__head">
+          <h2>Tu restaurante, a un solo toque.</h2>
+          <p>Tres pasos y empiezas a recibir pedidos.</p>
+        </div>
+        <ol class="steps">
+          <li>
+            <span class="steps__n">1</span>
+            <h3>Nos envías tu carta</h3>
+            <p>Platos, precios, fotos y tu logo. Nosotros armamos el diseño.</p>
+          </li>
+          <li>
+            <span class="steps__n">2</span>
+            <h3>Publicamos tu carta y tu QR</h3>
+            <p>Recibes tu enlace propio y un código QR listo para imprimir en mesas, flyers y stickers.</p>
+          </li>
+          <li>
+            <span class="steps__n">3</span>
+            <h3>Recibes pedidos por WhatsApp</h3>
+            <p>El cliente escanea, elige y pide. Tú confirmas y preparas.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Demo -->
+    <section class="block" id="demo">
+      <div class="wrap demo">
+        <div class="demo__copy">
+          <h2>Pídete algo, como lo haría tu cliente.</h2>
+          <p>Esta es una carta de ejemplo funcionando de verdad. Agrega platos, abre tu pedido y mira cómo quedaría el mensaje en WhatsApp.</p>
+          <ul class="demo__list">
+            <li><svg><use href="#i-check"/></svg>Fotos, categorías y precios</li>
+            <li><svg><use href="#i-check"/></svg>Carrito con total automático</li>
+            <li><svg><use href="#i-check"/></svg>Delivery o recojo en local</li>
+            <li><svg><use href="#i-check"/></svg>Pedido ordenado directo a WhatsApp</li>
+          </ul>
+          <p class="demo__note">El pedido de prueba se envía a nuestro WhatsApp. Puedes cerrarlo sin enviarlo.</p>
+          <a class="btn" href="demo/">Abrir la demo en pantalla completa</a>
+        </div>
+        <div class="demo__device">
+          <div class="phone phone--live">
+            <div class="phone__notch"></div>
+            <iframe src="demo/" title="Carta digital de ejemplo: La Sazón de la Casa" loading="lazy"></iframe>
+          </div>
         </div>
       </div>
     </section>
 
-    <section id="planes" class="section section--alt">
-      <div class="container">
-        <h2>Planes</h2>
-        <p class="section__lead">Diseño profesional por menos de S/ 1 por día. Cada página incluye un año de carta virtual con tu marca, código QR y pedidos directos a tu WhatsApp. Mientras más páginas, más ahorras.</p>
-        <div class="grid grid--3">
-          <article class="card plan">
+    <!-- Tipos de negocio -->
+    <section class="block block--fire" id="negocios">
+      <div class="wrap">
+        <div class="block__head block__head--light">
+          <h2>Que tus clientes pidan desde donde estén.</h2>
+          <p>Si vendes comida, tu carta digital funciona igual de bien.</p>
+        </div>
+        <ul class="kinds">
+          <li><svg aria-hidden="true"><use href="#i-plate"/></svg>Restaurantes</li>
+          <li><svg aria-hidden="true"><use href="#i-chicken"/></svg>Pollerías</li>
+          <li><svg aria-hidden="true"><use href="#i-fish"/></svg>Cevicherías</li>
+          <li><svg aria-hidden="true"><use href="#i-coffee"/></svg>Cafeterías</li>
+          <li><svg aria-hidden="true"><use href="#i-burger"/></svg>Hamburgueserías</li>
+          <li><svg aria-hidden="true"><use href="#i-wok"/></svg>Chifas</li>
+          <li><svg aria-hidden="true"><use href="#i-juice"/></svg>Juguerías</li>
+          <li><svg aria-hidden="true"><use href="#i-kitchen"/></svg>Dark kitchens</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Planes -->
+    <section class="block block--cream" id="planes">
+      <div class="wrap">
+        <div class="block__head">
+          <h2>Diseño profesional por menos de S/1 por día.</h2>
+          <p>Cada página incluye un año de carta digital con tu marca, código QR y pedidos directos a tu WhatsApp. Mientras más páginas, más ahorras.</p>
+        </div>
+        <div class="plans">
+          <article class="plan">
             <h3>1 página</h3>
-            <p class="price">S/ 299<small>/año</small></p>
-            <p class="per-day">S/ 0.82 por día</p>
+            <p class="plan__price">S/299<small>/año</small></p>
+            <p class="plan__day">S/0.82 por día</p>
             <ul>
-              <li>Carta virtual con tu marca</li>
-              <li>Código QR para mesas</li>
-              <li>Carrito y pedido a WhatsApp</li>
-              <li>Delivery o recojo en local</li>
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg>Carta digital con tu marca</li>
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg>Código QR para mesas</li>
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg>Carrito y pedido a WhatsApp</li>
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg>Delivery o recojo en local</li>
             </ul>
+            <a class="btn btn--outline" href="#" data-wa="Hola, quiero el plan de 1 página (S/299 al año) de YaPediste?">Elegir 1 página</a>
           </article>
-          <article class="card plan plan--featured">
-            <span class="badge">15% de descuento</span>
+          <article class="plan plan--hot">
+            <span class="plan__tag">15% de descuento</span>
             <h3>2 páginas</h3>
-            <p class="price">S/ 508<small>/año</small> <small><s>S/ 598</s></small></p>
-            <p class="per-day">S/ 0.70 por día por página</p>
+            <p class="plan__price">S/508<small>/año</small> <s>S/598</s></p>
+            <p class="plan__day">S/0.70 por día por página</p>
             <ul>
-              <li>Todo lo del plan de 1 página</li>
-              <li>Ideal para 2 locales o 2 marcas</li>
-              <li>Ahorras S/ 90</li>
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg>Todo lo del plan de 1 página</li>
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg>Ideal para 2 locales o 2 marcas</li>
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg>Ahorras S/90</li>
             </ul>
+            <a class="btn" href="#" data-wa="Hola, quiero el plan de 2 páginas (S/508 al año) de YaPediste?">Elegir 2 páginas</a>
           </article>
-          <article class="card plan">
-            <span class="badge">25% de descuento</span>
+          <article class="plan">
+            <span class="plan__tag">25% de descuento</span>
             <h3>3 páginas</h3>
-            <p class="price">S/ 672<small>/año</small> <small><s>S/ 897</s></small></p>
-            <p class="per-day">S/ 0.61 por día por página</p>
+            <p class="plan__price">S/672<small>/año</small> <s>S/897</s></p>
+            <p class="plan__day">S/0.61 por día por página</p>
             <ul>
-              <li>Todo lo del plan de 1 página</li>
-              <li>Ideal para cadenas o dark kitchens</li>
-              <li>Ahorras S/ 225</li>
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg>Todo lo del plan de 1 página</li>
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg>Ideal para cadenas o dark kitchens</li>
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg>Ahorras S/225</li>
             </ul>
+            <a class="btn btn--outline" href="#" data-wa="Hola, quiero el plan de 3 páginas (S/672 al año) de YaPediste?">Elegir 3 páginas</a>
           </article>
         </div>
       </div>
     </section>
 
-    <section id="contacto" class="section">
-      <div class="container contact">
-        <h2>¿Listo para tener tu carta virtual?</h2>
-        <p class="section__lead">Escríbenos y te mostramos cómo se vería tu restaurante.</p>
-        <a class="btn btn--wa" id="contact-wa" href="#">Escribir por WhatsApp</a>
+    <!-- Comparación -->
+    <section class="block" id="comparacion">
+      <div class="wrap">
+        <div class="block__head">
+          <h2>Antes anotabas. Ahora te llega listo.</h2>
+          <p>Lo que cambia frente a tomar pedidos por llamada, por foto de la carta o por apps con comisión.</p>
+        </div>
+        <div class="compare">
+          <div class="compare__col compare__col--old">
+            <h3>Sistema tradicional</h3>
+            <ul>
+              <li><svg aria-hidden="true"><use href="#i-x"/></svg>Pedidos por llamada que hay que anotar a mano</li>
+              <li><svg aria-hidden="true"><use href="#i-x"/></svg>Fotos o PDF de la carta difíciles de leer en el celular</li>
+              <li><svg aria-hidden="true"><use href="#i-x"/></svg>El cliente pregunta precios y suma él mismo</li>
+              <li><svg aria-hidden="true"><use href="#i-x"/></svg>Apps de delivery que cobran comisión por cada pedido</li>
+              <li><svg aria-hidden="true"><use href="#i-x"/></svg>El cliente tiene que descargar una app</li>
+            </ul>
+          </div>
+          <div class="compare__col compare__col--new">
+            <h3>Con <span class="brand-word"><b>Ya</b>Pediste?</span></h3>
+            <ul>
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg>El pedido llega escrito y ordenado a tu WhatsApp</li>
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg>Carta con fotos y categorías pensada para el celular</li>
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg>Precios a la vista y total calculado</li>
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg>Cero comisiones por pedido</li>
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg>Se abre con el QR o un enlace, sin descargar nada</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Preguntas frecuentes -->
+    <section class="block block--cream" id="preguntas">
+      <div class="wrap faq-wrap">
+        <div class="block__head">
+          <h2>Preguntas frecuentes</h2>
+          <p>¿Te queda otra duda? <a href="#" data-wa="Hola, tengo una consulta sobre YaPediste?">Escríbenos por WhatsApp</a>.</p>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>¿Mis clientes tienen que descargar una aplicación?</summary>
+            <p>No. Abren tu carta desde el código QR o desde tu enlace, en el navegador de su celular.</p>
+          </details>
+          <details>
+            <summary>¿Cobran comisión por cada pedido?</summary>
+            <p>No. Pagas S/299 al año por página y los pedidos que recibes por tu carta no tienen comisión.</p>
+          </details>
+          <details>
+            <summary>¿Cómo me llegan los pedidos?</summary>
+            <p>Como un mensaje de WhatsApp a tu número, con los productos, cantidades, total, nombre del cliente, si es delivery o recojo y, en delivery, la dirección.</p>
+          </details>
+          <details>
+            <summary>¿Qué necesito enviarles para empezar?</summary>
+            <p>Tu carta con platos y precios, fotos de tus platos, tu logo y el número de WhatsApp donde quieres recibir los pedidos.</p>
+          </details>
+          <details>
+            <summary>¿Qué incluye cada página?</summary>
+            <p>Un año de carta digital con tu marca, código QR para tus mesas, carrito de compras y pedidos directos a tu WhatsApp, con opción de delivery o recojo.</p>
+          </details>
+          <details>
+            <summary>Tengo más de un local, ¿qué plan me conviene?</summary>
+            <p>Con 2 páginas tienes 15% de descuento y con 3 páginas, 25%. Cada local o marca tiene su propia carta.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Llamada final -->
+    <section class="final">
+      <div class="wrap final__inner">
+        <span class="final__mark" aria-hidden="true">?</span>
+        <h2>Y tu restaurante, ¿ya pediste tu carta digital?</h2>
+        <p>¡Pide lo que te provoca! Tus clientes ya están en el celular: que te encuentren a un solo toque.</p>
+        <div class="final__actions">
+          <a class="btn btn--lg btn--mango" href="#" data-wa="Hola, quiero mi carta digital de YaPediste?">Quiero mi carta digital</a>
+          <a class="btn btn--lg btn--ghost-light" href="demo/">Probar demo</a>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer class="footer">
-    <div class="container">© <span id="year"></span> YaPediste.com</div>
+  <footer class="site-footer">
+    <div class="wrap footer__grid">
+      <div>
+        <a href="./" class="brand brand--footer" aria-label="YaPediste? inicio">
+          <svg class="brand-mark" aria-hidden="true"><use href="#i-logo"/></svg>
+          <span class="brand-word"><b>Ya</b>Pediste?</span>
+        </a>
+        <p class="footer__slogan">Escanea. Elige. Pide.</p>
+      </div>
+      <nav class="footer__nav" aria-label="Pie de página">
+        <a href="#beneficios">Beneficios</a>
+        <a href="#como-funciona">Cómo funciona</a>
+        <a href="demo/">Demo</a>
+        <a href="#planes">Planes</a>
+        <a href="#preguntas">Preguntas</a>
+      </nav>
+      <div class="footer__contact">
+        <a href="#" data-wa="Hola, tengo una consulta sobre YaPediste?"><svg aria-hidden="true"><use href="#i-wa"/></svg>+51 930 372 417</a>
+        <span>yapediste.com</span>
+      </div>
+    </div>
+    <div class="wrap footer__legal">© <span data-year></span> YaPediste? Hecho en Perú.</div>
   </footer>
 
-  <script>
-    // Cambia este número por el WhatsApp comercial (código de país + número, sin + ni espacios)
-    const SALES_WHATSAPP = "51930372417";
-    const msg = encodeURIComponent("Hola, quiero información sobre una carta virtual para mi restaurante.");
-    document.getElementById("contact-wa").href = `https://wa.me/${SALES_WHATSAPP}?text=${msg}`;
-    document.getElementById("year").textContent = new Date().getFullYear();
-  </script>
+  <a class="wa-float" href="#" data-wa="Hola, quiero mi carta digital de YaPediste?" aria-label="Escríbenos por WhatsApp">
+    <svg aria-hidden="true"><use href="#i-wa"/></svg>
+  </a>
+
+  <script src="assets/js/main.js" defer></script>
 </body>
 </html>

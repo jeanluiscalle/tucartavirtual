@@ -31,7 +31,7 @@ const renderMenu = (categories) => {
         <h2>${c.name}</h2>
         ${c.items.map((item) => `
           <article class="item">
-            ${item.image ? `<img src="${item.image}" alt="" loading="lazy">` : ""}
+            ${item.image ? `<img src="${item.image}" alt="" width="88" height="88" loading="lazy">` : ""}
             <div class="item__info">
               <h3>${item.name}</h3>
               <p>${item.description ?? ""}</p>
