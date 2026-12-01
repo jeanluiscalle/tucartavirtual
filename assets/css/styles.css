@@ -91,3 +91,8 @@ h1 { font-size: clamp(2rem, 4.5vw, 3.2rem); line-height: 1.1; margin: .4rem 0 1r
   .nav__links a:not(.btn) { display: none; }
   .plan--featured { transform: none; }
 }
+
+/* Precio diario */
+.daily { display: inline-block; margin: 1rem 0 0; padding: .55rem 1rem; border-radius: 999px; background: #ffe2d6; color: var(--brand-dark); font-size: 1.05rem; }
+.daily small { color: var(--muted); }
+.per-day { margin: -.2rem 0 .6rem !important; color: var(--brand) !important; font-weight: 700; }
