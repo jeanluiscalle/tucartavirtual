@@ -32,8 +32,8 @@ npx serve .
 | Paquete   | Descuento | Precio       |
 |-----------|-----------|--------------|
 | 1 página  | —         | S/ 450       |
-| 2 páginas | 15%       | S/ 765       |
-| 3 páginas | 25%       | S/ 1,012.50  |
+| 2 páginas | 20%       | S/ 720       |
+| 3 páginas | 35%       | S/ 877.50    |
 
 ## Pendiente
 
