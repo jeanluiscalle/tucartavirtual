@@ -30,5 +30,12 @@ npx serve .
 ## Pendiente
 
 - Poner el WhatsApp comercial real en `index.html` (`SALES_WHATSAPP`).
-- Ajustar precios de los planes y moneda.
+
+## Precios
+
+| Paquete   | Descuento | Precio       |
+|-----------|-----------|--------------|
+| 1 página  | —         | S/ 450       |
+| 2 páginas | 15%       | S/ 765       |
+| 3 páginas | 25%       | S/ 1,012.50  |
 - Publicar (GitHub Pages, Netlify o Vercel) y conectar el dominio `tucartavirtual.com`.
