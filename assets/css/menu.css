@@ -10,7 +10,7 @@
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--ink); padding-bottom: 6rem; }
 
-.r-header { background: var(--brand); color: #fff; padding: 2rem 1.2rem 1.5rem; text-align: center; }
+.r-header { background: linear-gradient(rgba(31,26,23,.45), rgba(31,26,23,.75)), url("../img/hero.jpg") center / cover; color: #fff; padding: 4rem 1.2rem 2rem; text-align: center; }
 .r-header h1 { margin: 0; font-size: 1.7rem; }
 .r-header p { margin: .3rem 0 0; opacity: .9; }
 
@@ -22,7 +22,7 @@ body { margin: 0; background: var(--bg); color: var(--ink); padding-bottom: 6rem
 .menu h2 { margin: 1.6rem 0 .8rem; font-size: 1.3rem; }
 
 .item { display: flex; gap: .9rem; align-items: center; background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: .9rem; margin-bottom: .7rem; }
-.item img { width: 72px; height: 72px; object-fit: cover; border-radius: 10px; }
+.item img { width: 92px; height: 92px; flex-shrink: 0; object-fit: cover; border-radius: 10px; }
 .item__info { flex: 1; }
 .item h3 { margin: 0; font-size: 1rem; }
 .item p { margin: .2rem 0 .4rem; color: var(--muted); font-size: .88rem; }
