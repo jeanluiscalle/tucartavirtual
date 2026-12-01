@@ -37,5 +37,4 @@ npx serve .
 
 ## Pendiente
 
-- Poner el WhatsApp comercial real en `index.html` (`SALES_WHATSAPP`).
 - Publicar (GitHub Pages, Netlify o Vercel) y conectar el dominio `tucartavirtual.com`.
