@@ -27,10 +27,6 @@ Abre la carpeta con cualquier servidor estático (el JSON se carga con `fetch`, 
 npx serve .
 ```
 
-## Pendiente
-
-- Poner el WhatsApp comercial real en `index.html` (`SALES_WHATSAPP`).
-
 ## Precios
 
 | Paquete   | Descuento | Precio       |
@@ -38,4 +34,8 @@ npx serve .
 | 1 página  | —         | S/ 450       |
 | 2 páginas | 15%       | S/ 765       |
 | 3 páginas | 25%       | S/ 1,012.50  |
+
+## Pendiente
+
+- Poner el WhatsApp comercial real en `index.html` (`SALES_WHATSAPP`).
 - Publicar (GitHub Pages, Netlify o Vercel) y conectar el dominio `tucartavirtual.com`.
