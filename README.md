@@ -1,4 +1,4 @@
-# TuCartaVirtual.com
+# YaPediste.com
 
 Servicio de diseño web para restaurantes: **cartas virtuales** (menú digital con QR) y **venta de comida con pedidos directos a WhatsApp**, sin comisiones por pedido.
 
@@ -17,7 +17,7 @@ assets/js/menu.js     Motor de la carta: renderiza el menú, carrito y envío a 
 
 1. Copia la carpeta `demo/` con el nombre del restaurante (ej. `la-sazon/`).
 2. Edita su `menu.json`: nombre, `whatsapp` (código de país + número, sin `+`), moneda, platos y precios. Opcional: `"image"` en cada plato.
-3. Publica y genera el QR apuntando a `https://tucartavirtual.com/la-sazon/`.
+3. Publica y genera el QR apuntando a `https://yapediste.com/la-sazon/`.
 
 ## Probar en local
 
@@ -37,4 +37,4 @@ npx serve .
 
 ## Pendiente
 
-- Publicar (GitHub Pages, Netlify o Vercel) y conectar el dominio `tucartavirtual.com`.
+- Conectar el dominio `yapediste.com` (registros DNS apuntando a GitHub Pages).
