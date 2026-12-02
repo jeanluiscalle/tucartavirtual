@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800;900&family=Inter:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{--fire:#F04418;--fire6:#D93A12;--mango:#FFCA28;--ink:#191919;--cream:#FFF6EB;--wa:#25D366}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Poppins,sans-serif;background:#888;display:flex;gap:40px;padding:40px}
+.art{position:relative;width:1080px;height:1920px;overflow:hidden;flex:none}
+.abs{position:absolute}
+svg{display:block}
+.hl{display:inline-block;font-style:normal}
+/* Logo */
+.brand{display:flex;align-items:center;gap:18px;font-weight:900;font-size:58px;letter-spacing:-2px}
+.brand svg{width:86px;height:80px}
+/* Lista de beneficios */
+.list{display:grid;gap:26px}
+.li{display:flex;align-items:center;gap:24px;padding:22px 30px;border-radius:34px;font-weight:800;font-size:47px;line-height:1.1;white-space:nowrap}
+.li .ic{width:90px;height:90px;border-radius:28px;display:grid;place-items:center;flex:none}
+.li .ic svg{width:58px;height:58px}
+/* Teléfono y pedido */
+.phone{width:470px;height:930px;background:var(--ink);border-radius:66px;padding:18px;box-shadow:0 50px 90px -30px rgba(0,0,0,.55)}
+.screen{position:relative;height:100%;background:#fff;border-radius:50px;overflow:hidden;color:var(--ink)}
+.notch{position:absolute;left:50%;top:14px;width:120px;height:30px;margin-left:-60px;background:var(--ink);border-radius:16px}
+.mh{padding:64px 26px 18px;background:var(--fire);color:#fff}
+.mh b{display:block;font-size:31px;font-weight:800}
+.mh small{font-family:Inter;font-size:18px;opacity:.9}
+.it{display:flex;gap:14px;align-items:center;margin:0 20px;padding:15px 0;border-bottom:2px solid #f1e8e1}
+.it .ph{width:92px;height:92px;border-radius:20px;background-size:cover;background-position:center;flex:none}
+.it b{display:block;font-size:24px;font-weight:700;line-height:1.15}
+.it em{font-style:normal;font-weight:800;font-size:22px;color:var(--fire6)}
+.it .pl{margin-left:auto;width:48px;height:48px;border-radius:50%;background:var(--fire);color:#fff;display:grid;place-items:center;font-size:34px;font-weight:700;flex:none}
+.bar{position:absolute;left:18px;right:18px;bottom:20px;padding:20px;border-radius:24px;background:var(--wa);font-weight:800;font-size:23px;display:flex;justify-content:center;gap:10px;align-items:center}
+.bar svg{width:32px;height:32px}
+.notif{width:560px;padding:26px 28px;border-radius:32px;background:#E7FFDB;color:#111;box-shadow:0 40px 70px -20px rgba(0,0,0,.55)}
+.notif .hd{display:flex;align-items:center;gap:16px;margin-bottom:12px}
+.notif .hd .i{width:64px;height:64px;border-radius:18px;background:var(--wa);display:grid;place-items:center}
+.notif .hd .i svg{width:42px;height:42px;color:#fff}
+.notif .hd b{font-size:32px;font-weight:800;color:#0b7a3e}
+.notif .ln{font-family:Inter;font-size:27px;line-height:1.5;font-weight:500;display:flex;justify-content:space-between}
+.notif hr{border:0;border-top:3px dashed #a8d9a0;margin:8px 0}
+.notif .tot{font-family:Poppins;font-weight:900;font-size:34px}
+.cta{display:flex;align-items:center;justify-content:center;gap:18px;padding:30px 40px;border-radius:999px;background:var(--wa);color:var(--ink);font-weight:800;font-size:50px;box-shadow:0 30px 60px -20px rgba(0,0,0,.45);white-space:nowrap}
+.cta svg{width:62px;height:62px}
+.price{display:inline-flex;align-items:baseline;gap:14px;padding:16px 30px;border-radius:24px;font-weight:800;font-size:40px}
+.price b{font-weight:900;font-size:58px}
+
+/* ===== A: naranja ===== */
+#a{background:radial-gradient(900px 900px at 100% 100%,#ff6a3d 0,transparent 60%),var(--fire);color:#fff}
+#a .brand{left:80px;top:170px}
+#a .brand b{color:var(--mango)}
+#a .h{left:80px;top:280px;font-weight:900;font-size:122px;line-height:.97;letter-spacing:-5px}
+#a .h span{color:var(--mango)}
+#a .list{left:80px;top:700px;width:920px}
+#a .li{background:rgba(255,255,255,.14);border:3px solid rgba(255,255,255,.28)}
+#a .li .ic{background:#fff}
+#a .li .ic svg{color:var(--fire6)}
+#a .li.wa .ic{background:var(--wa)} #a .li.wa .ic svg{color:#fff}
+#a .price{left:80px;top:1190px;background:var(--mango);color:var(--ink)}
+#a .cta{left:80px;top:1325px;width:920px}
+#a .url{left:0;right:0;top:1490px;text-align:center;font-weight:700;font-size:38px;color:#ffe1d6}
+#a .dish{width:420px;height:420px;border-radius:50%;border:12px solid #fff;background-size:cover;background-position:center;box-shadow:0 30px 60px rgba(0,0,0,.3)}
+#a .d1{left:-60px;top:1600px;background-image:url(../../../assets/img/lomo-saltado.jpg)}
+#a .d2{left:330px;top:1660px;background-image:url(../../../assets/img/ceviche.jpg)}
+#a .d3{left:720px;top:1600px;background-image:url(../../../assets/img/causa-limena.jpg)}
+
+/* ===== B: crema con plato ===== */
+#b{background:var(--cream);color:var(--ink)}
+#b .photo{left:0;top:0;width:1080px;height:820px;background:url(../../../assets/img/lomo-saltado.jpg) center 55%/cover}
+#b .photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(25,25,25,.8) 0,rgba(25,25,25,.45) 45%,rgba(25,25,25,.1) 75%,var(--cream) 100%)}
+#b .brand{left:80px;top:170px;color:#fff;z-index:2}
+#b .brand b{color:var(--mango)}
+#b .h{left:80px;top:280px;z-index:2;font-weight:900;font-size:122px;line-height:.97;letter-spacing:-5px;color:#fff;text-shadow:0 6px 30px rgba(0,0,0,.35)}
+#b .h span{color:var(--mango)}
+#b .list{left:80px;top:750px;width:920px}
+#b .li{background:#fff;box-shadow:0 20px 40px -24px rgba(0,0,0,.35)}
+#b .li .ic{background:var(--fire)} #b .li .ic svg{color:#fff}
+#b .li.wa .ic{background:var(--wa)}
+#b .price{left:80px;top:1235px;background:var(--ink);color:#fff}
+#b .price b{color:var(--mango)}
+#b .cta{left:80px;top:1370px;width:920px}
+#b .url{left:0;right:0;top:1535px;text-align:center;font-weight:700;font-size:38px;color:#555}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="logo" viewBox="0 0 52 48"><path d="M16 4h20a12 12 0 0 1 12 12v8a12 12 0 0 1-12 12H22l-10 8 1.6-8.6A12 12 0 0 1 4 24v-8A12 12 0 0 1 16 4Z" fill="#F04418"/><path d="m15.5 20.5 6 6 11-11.5" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="44" cy="6" r="6" fill="#FFCA28" stroke="#fff" stroke-width="3"/></symbol>
+  <symbol id="logoW" viewBox="0 0 52 48"><path d="M16 4h20a12 12 0 0 1 12 12v8a12 12 0 0 1-12 12H22l-10 8 1.6-8.6A12 12 0 0 1 4 24v-8A12 12 0 0 1 16 4Z" fill="#fff"/><path d="m15.5 20.5 6 6 11-11.5" fill="none" stroke="#F04418" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="44" cy="6" r="6" fill="#FFCA28" stroke="#F04418" stroke-width="3"/></symbol>
+  <symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></symbol>
+  <symbol id="web" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/></g></symbol>
+  <symbol id="menu" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M9.5 7h5M9.5 11h5M9.5 15h3"/></g></symbol>
+  <symbol id="nocom" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M19 5 5 19"/><circle cx="7" cy="7" r="2.5"/><circle cx="17" cy="17" r="2.5"/></g></symbol>
+</svg>
+
+<!-- ===== Versión A ===== -->
+<div class="art" id="a">
+  <div class="abs dish d1"></div><div class="abs dish d2"></div><div class="abs dish d3"></div>
+  <div class="abs brand"><svg><use href="#logoW"/></svg><span><b>Ya</b>Pediste?</span></div>
+  <div class="abs h"><i class="hl">Diseño web</i><br><i class="hl">para</i><br><i class="hl"><span>restaurantes</span></i></div>
+  <div class="abs list">
+    <div class="li"><div class="ic"><svg><use href="#menu"/></svg></div>Cartas online</div>
+    <div class="li wa"><div class="ic"><svg><use href="#wa"/></svg></div>Pedidos directo al WhatsApp</div>
+    <div class="li"><div class="ic"><svg><use href="#nocom"/></svg></div>Sin comisiones por pedido</div>
+  </div>
+  <div class="abs price">Desde <b>S/299</b> al año</div>
+  <div class="abs cta"><svg><use href="#wa"/></svg>Escríbenos por WhatsApp</div>
+  <div class="abs url">yapediste.com</div>
+</div>
+
+<!-- ===== Versión B ===== -->
+<div class="art" id="b">
+  <div class="abs photo"></div>
+  <div class="abs brand"><svg><use href="#logoW"/></svg><span><b>Ya</b>Pediste?</span></div>
+  <div class="abs h"><i class="hl">Diseño web</i><br><i class="hl">para</i><br><i class="hl"><span>restaurantes</span></i></div>
+  <div class="abs list">
+    <div class="li"><div class="ic"><svg><use href="#menu"/></svg></div>Cartas online</div>
+    <div class="li wa"><div class="ic"><svg><use href="#wa"/></svg></div>Pedidos directo al WhatsApp</div>
+    <div class="li"><div class="ic"><svg><use href="#web"/></svg></div>Tu propio dominio .com</div>
+  </div>
+  <div class="abs price">Por menos de <b>S/1</b> al día</div>
+  <div class="abs cta"><svg><use href="#wa"/></svg>Escríbenos por WhatsApp</div>
+  <div class="abs url">yapediste.com · Sin comisiones por pedido</div>
+</div>
+<script>
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),prog=(t,s,d)=>clamp((t-s)/d),lerp=(a,b,p)=>a+(b-a)*p;
+const out=p=>1-Math.pow(1-p,3),back=p=>{const c=1.70158;return 1+(c+1)*Math.pow(p-1,3)+c*Math.pow(p-1,2)};
+function up(el,t,s,dy=90,d=.45){const p=prog(t,s,d);el.style.opacity=clamp(p*1.7);el.style.transform=`translateY(${lerp(dy,0,out(p))}px)`}
+function left(el,t,s,d=.45){const p=prog(t,s,d);el.style.opacity=clamp(p*1.7);el.style.transform=`translateX(${lerp(-260,0,out(p))}px)`}
+function pop(el,t,s,extra=''){const p=prog(t,s,.5);el.style.opacity=p>0?1:0;el.style.transform=`scale(${p===0?0:back(p)}) ${extra}`}
+window.render=function(id,t){
+  const r=document.getElementById(id),q=c=>r.querySelector(c),qa=c=>[...r.querySelectorAll(c)];
+  up(q('.brand'),t,0,-50,.4);
+  qa('.hl').forEach((el,i)=>up(el,t,.15+i*.18,110,.5));
+  qa('.li').forEach((el,i)=>left(el,t,.9+i*.22));
+  // Ícono de WhatsApp de la lista: pequeño saludo
+  const w=q('.li.wa .ic');const wp=prog(t,2.3,.6);w.style.transform=`rotate(${Math.sin(wp*Math.PI*3)*14*(1-wp)}deg) scale(${1+.15*Math.sin(wp*Math.PI)})`;
+  pop(q('.price'),t,1.75,'rotate(-2deg)');
+  const c=q('.cta');const cp=prog(t,2.05,.5);c.style.opacity=cp>0?1:0;
+  const pulse=t>2.7?1+.035*Math.sin((t-2.7)*Math.PI*2*1.1):1;c.style.transform=`scale(${(cp===0?0:back(cp))*pulse})`;
+  up(q('.url'),t,2.4,30,.4);
+  qa('.dish').forEach((el,i)=>{const p=prog(t,.3+i*.15,.7);el.style.transform=`translateY(${lerp(400,0,out(p))+Math.sin(t*2+i)*8}px) rotate(${Math.sin(t*1.3+i)*3}deg)`});
+  const ph=q('.photo');if(ph)ph.style.transform=`scale(${1.12-t*.02})`;
+};
+</script>
+</body></html>
